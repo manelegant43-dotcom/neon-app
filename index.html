@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Frisör Bokning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="neon-circle"></div>
+    <div class="neon-circle"></div>
+    
+    <div class="container">
+        <h1>Neon Frisör</h1>
+        <p class="subtitle">Boka din tid online</p>
+        
+        <div class="booking-form">
+            <div class="input-group">
+                <label for="name">Namn</label>
+                <input type="text" id="name" placeholder="Ange ditt fulla namn">
+            </div>
+            
+            <div class="input-group">
+                <label for="phone">Telefon</label>
+                <input type="tel" id="phone" placeholder="Ange ditt telefonnummer">
+            </div>
+            
+            <div class="input-group">
+                <label for="service">Välj behandling</label>
+                <select id="service">
+                    <option value="">Välj en behandling</option>
+                    <option value="klippning">Herklippning - 450 kr</option>
+                    <option value="färgning">Hårfärgning - 890 kr</option>
+                    <option value="balayage">Balayage - 1200 kr</option>
+                    <option value="skägg">Skägghållning - 250 kr</option>
+                    <option value="packning">Hårbottenpackning - 350 kr</option>
+                </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="date">Datum</label>
+                <input type="date" id="date" min="">
+            </div>
+            
+            <div class="input-group">
+                <label for="time">Tid</label>
+                <select id="time">
+                    <option value="">Välj tid</option>
+                    <!-- Tiderna fylls med JavaScript -->
+                </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="stylist">Välj frisör</label>
+                <select id="stylist">
+                    <option value="">Välj frisör</option>
+                    <option value="anna">Anna - Expert på färg</option>
+                    <option value="mikael">Mikael - Herrklippning specialist</option>
+                    <option value="sara">Sara - Balayage mästare</option>
+                </select>
+            </div>
+            
+            <button id="submitBtn">Boka Tid</button>
+        </div>
+        
+        <div class="result" id="result">
+            Din bokning kommer att visas här...
+        </div>
+        
+        <div class="bookings-list" id="bookingsList">
+            <h3>Dina bokningar</h3>
+            <div id="bookingsContainer"></div>
+        </div>
+        
+        <div class="footer">
+            Neon Frisör &copy; 2024 | Öppet: Mån-Fre 9-18, Lör 10-16
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
